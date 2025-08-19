@@ -8,6 +8,8 @@ import { Input } from '@/components/ui/input';
 import { DashboardLayout } from '@/components/dashboard-layout';
 import { Calendar, Users, Trophy, Search, Filter, Clock, MapPin, Star } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
+import Link from 'next/link';
 
 export default function ParticipantDashboard() {
   const [searchTerm, setSearchTerm] = useState('');
@@ -213,7 +215,10 @@ export default function ParticipantDashboard() {
                           {hackathon.participants}/{hackathon.maxParticipants} participants
                         </span>
                       </div>
-                      <Button>Register Now</Button>
+                      <Link href='/participant'>
+                       <Button>Register Now</Button>
+                      </Link>
+                     
                     </div>
                   </CardContent>
                 </Card>
@@ -276,7 +281,7 @@ export default function ParticipantDashboard() {
                   <Users className="h-16 w-16 text-gray-400 mx-auto mb-4" />
                   <h3 className="text-lg font-semibold mb-2">Team Formation Coming Soon</h3>
                   <p className="text-gray-500">
-                    We're building an awesome team formation feature to help you connect with like-minded developers.
+                    We are building an awesome team formation feature to help you connect with like-minded developers.
                   </p>
                 </div>
               </CardContent>

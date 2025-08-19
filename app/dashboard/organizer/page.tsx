@@ -105,7 +105,33 @@ export default function OrganizerDashboard() {
   const [selectedEvent, setSelectedEvent] = useState<any>(null);
 
   // Add state for active tab
-  const [activeTab, setActiveTab] = useState("events");
+    const [activeTab, setActiveTab] = useState("events");
+  const [participants, setParticipants] = useState([
+    {
+      id: 1,
+      teamName: "The A-Team",
+      teamSize: 4,
+      techStack: "React, Node.js, PostgreSQL",
+      projectIdeas: "A platform for connecting mentors and mentees",
+      githubRepo: "https://github.com/a-team/project",
+    },
+    {
+      id: 2,
+      teamName: "Code Wizards",
+      teamSize: 3,
+      techStack: "Vue, Firebase, TailwindCSS",
+      projectIdeas: "A real-time code collaboration tool",
+      githubRepo: "https://github.com/codewizards/realtime-editor",
+    },
+    {
+      id: 3,
+      teamName: "Data Dynamos",
+      teamSize: 5,
+      techStack: "Python, Flask, Docker, Kubernetes",
+      projectIdeas: "A predictive analytics dashboard for e-commerce",
+      githubRepo: "https://github.com/datadynamos/ecommerce-analytics",
+    },
+  ]);
 
   // Handle input changes
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
